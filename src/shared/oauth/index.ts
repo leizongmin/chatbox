@@ -58,3 +58,13 @@ export function createBearerOAuthFetch(..._args: unknown[]): undefined {
 export function createOpenAIOAuthFetch(..._args: unknown[]): undefined {
   return undefined
 }
+
+export const OAuthIpcChannels = {
+  LOGIN: 'oauth:login',
+  START_LOGIN: 'oauth:start-login',
+  CANCEL: 'oauth:cancel',
+  EXCHANGE_CODE: 'oauth:exchange-code',
+  START_DEVICE_FLOW: 'oauth:start-device-flow',
+  WAIT_DEVICE_TOKEN: 'oauth:wait-device-token',
+  REFRESH: 'oauth:refresh',
+} as const
