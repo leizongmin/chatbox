@@ -185,6 +185,7 @@ node-compile-cache/
 
 *storybook.log
 storybook-static
+.acceptance/
 .gstack/
 .worktrees/
 .claude/worktrees/
